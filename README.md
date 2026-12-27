@@ -10,4 +10,4 @@ A simple platform where people can report everyday problems, track their complai
 - AI API: Gemini API
 
 ## Setup
-Coming soon
+Coming soon.
